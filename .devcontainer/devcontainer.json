@@ -1,0 +1,20 @@
+// Dev container configuration for GA2
+// Name MUST be: ga2-44549a
+{
+    "name": "ga2-44549a",
+    "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+    "features": {
+        "ghcr.io/devcontainers/features/python:1": {
+            "version": "3.11"
+        }
+    },
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "astral-sh.uv",
+                "ms-python.python"
+            ]
+        }
+    },
+    "postCreateCommand": "pip install uv && uv pip install fastapi --system"
+}
